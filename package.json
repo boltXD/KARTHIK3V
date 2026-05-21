@@ -1,0 +1,26 @@
+{
+  "name": "motion-kling-landing",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "asset:still": "node scripts/create-source-still.mjs",
+    "asset:kling": "node scripts/generate-kling.mjs",
+    "asset:perfume-motion": "node scripts/generate-perfume-motion.mjs"
+  },
+  "dependencies": {
+    "@phosphor-icons/react": "^2.1.10",
+    "gsap": "^3.15.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "@fal-ai/client": "^1.10.1",
+    "@vitejs/plugin-react": "^6.0.2",
+    "sharp": "^0.34.5",
+    "vite": "^8.0.13"
+  }
+}

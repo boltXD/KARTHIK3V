@@ -1,0 +1,309 @@
+{
+  "communities": {
+    "0": [
+      "brand_phase_aroma",
+      "comp_calltoentry",
+      "comp_cinematicexp",
+      "comp_memoryconstants",
+      "comp_phasearoma",
+      "comp_powerline",
+      "comp_revealinit",
+      "page_home",
+      "purple_color_light",
+      "purple_color_mid",
+      "reveal_css_class",
+      "scroll_section_sequence"
+    ],
+    "1": [
+      "brand_3versions",
+      "brand_narrative_system",
+      "brand_user_transformation_phases",
+      "comp_systemintro",
+      "comp_usertransformation",
+      "layout_fontinter_load",
+      "layout_fontsyne_load",
+      "layout_metadata",
+      "layout_root",
+      "tailwind_font_inter",
+      "tailwind_font_syne"
+    ],
+    "2": [
+      "grain_feTurbulence",
+      "grain_rect",
+      "grain_svgAsset",
+      "grain_visualPurpose",
+      "logo_arrowChevron",
+      "logo_brandmark",
+      "logo_colorBlack",
+      "logo_colorPurple",
+      "logo_grainyTexture",
+      "logo_numeral3",
+      "logo_sparkStar"
+    ],
+    "3": [
+      "comp_footer",
+      "comp_hero",
+      "comp_nav",
+      "purple_color_deep",
+      "purple_color_pale",
+      "purple_color_primary",
+      "tailwind_anim_float",
+      "tailwind_anim_glowpulse",
+      "tailwind_anim_scrollline",
+      "tailwind_purple_palette"
+    ],
+    "4": [
+      "brand_fragrance_orchestration",
+      "brand_memoryconstants_concept",
+      "comp_compositions",
+      "comp_orchestrate",
+      "fragrance_notes_base",
+      "fragrance_notes_heart",
+      "fragrance_notes_top",
+      "product_echo",
+      "product_signal",
+      "product_void"
+    ],
+    "5": [
+      "claudemd_agent_comms",
+      "claudemd_memory",
+      "claudemd_rules",
+      "claudemd_swarm"
+    ],
+    "6": [
+      "nav_onscroll",
+      "src_components_nav_tsx"
+    ],
+    "7": [
+      "revealinit_revealinit",
+      "src_components_revealinit_tsx"
+    ],
+    "8": [
+      "cinematicexp_cinematicexp",
+      "src_components_cinematicexp_tsx"
+    ],
+    "9": [
+      "next_env_d_ts"
+    ],
+    "10": [
+      "tailwind_config_ts"
+    ],
+    "11": [
+      "next_config_ts"
+    ],
+    "12": [
+      "src_app_layout_tsx"
+    ],
+    "13": [
+      "src_app_page_tsx"
+    ],
+    "14": [
+      "src_components_hero_tsx"
+    ],
+    "15": [
+      "src_components_phasearoma_tsx"
+    ],
+    "16": [
+      "src_components_orchestrate_tsx"
+    ],
+    "17": [
+      "src_components_systemintro_tsx"
+    ],
+    "18": [
+      "src_components_usertransformation_tsx"
+    ],
+    "19": [
+      "src_components_footer_tsx"
+    ],
+    "20": [
+      "src_components_memoryconstants_tsx"
+    ],
+    "21": [
+      "src_components_powerline_tsx"
+    ],
+    "22": [
+      "src_components_compositions_tsx"
+    ],
+    "23": [
+      "src_components_calltoentry_tsx"
+    ],
+    "24": [
+      "nextenv_typescript_refs"
+    ],
+    "25": [
+      "tailwind_config"
+    ],
+    "26": [
+      "tailwind_anim_blink"
+    ],
+    "27": [
+      "nextconfig"
+    ]
+  },
+  "cohesion": {
+    "0": 0.3,
+    "1": 0.22,
+    "2": 0.24,
+    "3": 0.24,
+    "4": 0.31,
+    "5": 0.5,
+    "6": 1.0,
+    "7": 1.0,
+    "8": 1.0,
+    "9": 1.0,
+    "10": 1.0,
+    "11": 1.0,
+    "12": 1.0,
+    "13": 1.0,
+    "14": 1.0,
+    "15": 1.0,
+    "16": 1.0,
+    "17": 1.0,
+    "18": 1.0,
+    "19": 1.0,
+    "20": 1.0,
+    "21": 1.0,
+    "22": 1.0,
+    "23": 1.0,
+    "24": 1.0,
+    "25": 1.0,
+    "26": 1.0,
+    "27": 1.0
+  },
+  "gods": [
+    {
+      "id": "page_home",
+      "label": "Home Page (page.tsx)",
+      "edges": 14
+    },
+    {
+      "id": "reveal_css_class",
+      "label": ".reveal CSS Scroll-Reveal Pattern",
+      "edges": 10
+    },
+    {
+      "id": "brand_memoryconstants_concept",
+      "label": "Memory Constants \u2014 Sensory Anchor Concept",
+      "edges": 10
+    },
+    {
+      "id": "comp_hero",
+      "label": "Hero Component",
+      "edges": 8
+    },
+    {
+      "id": "comp_compositions",
+      "label": "Compositions Component",
+      "edges": 7
+    },
+    {
+      "id": "comp_orchestrate",
+      "label": "Orchestrate Component",
+      "edges": 7
+    },
+    {
+      "id": "logo_brandmark",
+      "label": "3Love Brand Logo",
+      "edges": 6
+    },
+    {
+      "id": "tailwind_purple_palette",
+      "label": "Purple Design Palette",
+      "edges": 5
+    },
+    {
+      "id": "tailwind_font_syne",
+      "label": "Syne Font Token",
+      "edges": 5
+    },
+    {
+      "id": "comp_nav",
+      "label": "Nav Component",
+      "edges": 5
+    }
+  ],
+  "surprises": [
+    {
+      "source": "MemoryConstants Component",
+      "target": "Purple Deep #1A0533",
+      "source_files": [
+        "src/components/MemoryConstants.tsx",
+        "tailwind.config.ts"
+      ],
+      "confidence": "INFERRED",
+      "relation": "references",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "Syne Google Font Loader",
+      "target": "Syne Font Token",
+      "source_files": [
+        "src/app/layout.tsx",
+        "tailwind.config.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "implements",
+      "why": "connects across different repos/directories; peripheral node `Syne Google Font Loader` unexpectedly reaches hub `Syne Font Token`"
+    },
+    {
+      "source": "Hero Component",
+      "target": "Syne Font Token",
+      "source_files": [
+        "src/components/Hero.tsx",
+        "tailwind.config.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "Nav Component",
+      "target": "Syne Font Token",
+      "source_files": [
+        "src/components/Nav.tsx",
+        "tailwind.config.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "Compositions Component",
+      "target": "Syne Font Token",
+      "source_files": [
+        "src/components/Compositions.tsx",
+        "tailwind.config.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; bridges separate communities"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `Home Page (page.tsx)` connect `Community 0` to `Community 1`, `Community 3`, `Community 4`?",
+      "why": "High betweenness centrality (0.089) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `Hero Component` connect `Community 3` to `Community 0`, `Community 1`?",
+      "why": "High betweenness centrality (0.051) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `Orchestrate Component` connect `Community 4` to `Community 0`?",
+      "why": "High betweenness centrality (0.036) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 9 inferred relationships involving `Memory Constants \u2014 Sensory Anchor Concept` (e.g. with `3 Versions of Love \u2014 Core Concept` and `Phase 1 \u2014 Aroma`) actually correct?",
+      "why": "`Memory Constants \u2014 Sensory Anchor Concept` has 9 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `Next.js TypeScript References`, `Tailwind CSS Configuration`, `Float Animation Keyframe` to the rest of the system?",
+      "why": "15 weakly-connected nodes found - possible documentation gaps or missing edges."
+    }
+  ]
+}

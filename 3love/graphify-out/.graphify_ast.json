@@ -1,0 +1,389 @@
+{
+  "nodes": [
+    {
+      "id": "next_env_d_ts",
+      "label": "next-env.d.ts",
+      "file_type": "code",
+      "source_file": "next-env.d.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "tailwind_config_ts",
+      "label": "tailwind.config.ts",
+      "file_type": "code",
+      "source_file": "tailwind.config.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "next_config_ts",
+      "label": "next.config.ts",
+      "file_type": "code",
+      "source_file": "next.config.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_app_layout_tsx",
+      "label": "layout.tsx",
+      "file_type": "code",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_app_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_hero_tsx",
+      "label": "Hero.tsx",
+      "file_type": "code",
+      "source_file": "src/components/Hero.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_nav_tsx",
+      "label": "Nav.tsx",
+      "file_type": "code",
+      "source_file": "src/components/Nav.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "nav_onscroll",
+      "label": "onScroll()",
+      "file_type": "code",
+      "source_file": "src/components/Nav.tsx",
+      "source_location": "L16"
+    },
+    {
+      "id": "src_components_phasearoma_tsx",
+      "label": "PhaseAroma.tsx",
+      "file_type": "code",
+      "source_file": "src/components/PhaseAroma.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_orchestrate_tsx",
+      "label": "Orchestrate.tsx",
+      "file_type": "code",
+      "source_file": "src/components/Orchestrate.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_systemintro_tsx",
+      "label": "SystemIntro.tsx",
+      "file_type": "code",
+      "source_file": "src/components/SystemIntro.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_revealinit_tsx",
+      "label": "RevealInit.tsx",
+      "file_type": "code",
+      "source_file": "src/components/RevealInit.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "revealinit_revealinit",
+      "label": "RevealInit()",
+      "file_type": "code",
+      "source_file": "src/components/RevealInit.tsx",
+      "source_location": "L5"
+    },
+    {
+      "id": "src_components_usertransformation_tsx",
+      "label": "UserTransformation.tsx",
+      "file_type": "code",
+      "source_file": "src/components/UserTransformation.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_cinematicexp_tsx",
+      "label": "CinematicExp.tsx",
+      "file_type": "code",
+      "source_file": "src/components/CinematicExp.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "cinematicexp_cinematicexp",
+      "label": "CinematicExp()",
+      "file_type": "code",
+      "source_file": "src/components/CinematicExp.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_footer_tsx",
+      "label": "Footer.tsx",
+      "file_type": "code",
+      "source_file": "src/components/Footer.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_memoryconstants_tsx",
+      "label": "MemoryConstants.tsx",
+      "file_type": "code",
+      "source_file": "src/components/MemoryConstants.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_powerline_tsx",
+      "label": "PowerLine.tsx",
+      "file_type": "code",
+      "source_file": "src/components/PowerLine.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_compositions_tsx",
+      "label": "Compositions.tsx",
+      "file_type": "code",
+      "source_file": "src/components/Compositions.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_calltoentry_tsx",
+      "label": "CallToEntry.tsx",
+      "file_type": "code",
+      "source_file": "src/components/CallToEntry.tsx",
+      "source_location": "L1"
+    }
+  ],
+  "edges": [
+    {
+      "source": "tailwind_config_ts",
+      "target": "tailwindcss",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "tailwind.config.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "next_config_ts",
+      "target": "next",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "next.config.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_layout_tsx",
+      "target": "next",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_layout_tsx",
+      "target": "google",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_layout_tsx",
+      "target": "src_app_globals_css",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page_tsx",
+      "target": "nav",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page_tsx",
+      "target": "hero",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page_tsx",
+      "target": "revealinit",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page_tsx",
+      "target": "systemintro",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page_tsx",
+      "target": "usertransformation",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page_tsx",
+      "target": "memoryconstants",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page_tsx",
+      "target": "phasearoma",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page_tsx",
+      "target": "compositions",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page_tsx",
+      "target": "orchestrate",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page_tsx",
+      "target": "cinematicexp",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page_tsx",
+      "target": "powerline",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page_tsx",
+      "target": "calltoentry",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page_tsx",
+      "target": "footer",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_hero_tsx",
+      "target": "image",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Hero.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_nav_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Nav.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_nav_tsx",
+      "target": "image",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Nav.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_nav_tsx",
+      "target": "nav_onscroll",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Nav.tsx",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_revealinit_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/RevealInit.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_revealinit_tsx",
+      "target": "revealinit_revealinit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/RevealInit.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_cinematicexp_tsx",
+      "target": "cinematicexp_cinematicexp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/CinematicExp.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_footer_tsx",
+      "target": "image",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Footer.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

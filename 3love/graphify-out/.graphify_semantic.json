@@ -1,0 +1,1741 @@
+{
+  "nodes": [
+    {
+      "id": "nextenv_typescript_refs",
+      "label": "Next.js TypeScript References",
+      "file_type": "code",
+      "source_file": "next-env.d.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "tailwind_config",
+      "label": "Tailwind CSS Configuration",
+      "file_type": "code",
+      "source_file": "tailwind.config.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "tailwind_purple_palette",
+      "label": "Purple Design Palette",
+      "file_type": "code",
+      "source_file": "tailwind.config.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "tailwind_font_syne",
+      "label": "Syne Font Token",
+      "file_type": "code",
+      "source_file": "tailwind.config.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "tailwind_font_inter",
+      "label": "Inter Font Token",
+      "file_type": "code",
+      "source_file": "tailwind.config.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "tailwind_anim_float",
+      "label": "Float Animation Keyframe",
+      "file_type": "code",
+      "source_file": "tailwind.config.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "tailwind_anim_glowpulse",
+      "label": "Glow Pulse Animation Keyframe",
+      "file_type": "code",
+      "source_file": "tailwind.config.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "tailwind_anim_scrollline",
+      "label": "Scroll Line Animation Keyframe",
+      "file_type": "code",
+      "source_file": "tailwind.config.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "tailwind_anim_blink",
+      "label": "Blink Animation Keyframe",
+      "file_type": "code",
+      "source_file": "tailwind.config.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "nextconfig",
+      "label": "Next.js Config",
+      "file_type": "code",
+      "source_file": "next.config.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "layout_root",
+      "label": "Root Layout",
+      "file_type": "code",
+      "source_file": "src/app/layout.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "layout_metadata",
+      "label": "Site Metadata \u2014 3love Memory Constants",
+      "file_type": "code",
+      "source_file": "src/app/layout.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "layout_fontsyne_load",
+      "label": "Syne Google Font Loader",
+      "file_type": "code",
+      "source_file": "src/app/layout.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "layout_fontinter_load",
+      "label": "Inter Google Font Loader",
+      "file_type": "code",
+      "source_file": "src/app/layout.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "page_home",
+      "label": "Home Page (page.tsx)",
+      "file_type": "code",
+      "source_file": "src/app/page.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "comp_nav",
+      "label": "Nav Component",
+      "file_type": "code",
+      "source_file": "src/components/Nav.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "comp_hero",
+      "label": "Hero Component",
+      "file_type": "code",
+      "source_file": "src/components/Hero.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "comp_revealinit",
+      "label": "RevealInit \u2014 Scroll Reveal System",
+      "file_type": "code",
+      "source_file": "src/components/RevealInit.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "comp_systemintro",
+      "label": "SystemIntro Component",
+      "file_type": "code",
+      "source_file": "src/components/SystemIntro.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "comp_usertransformation",
+      "label": "UserTransformation Component",
+      "file_type": "code",
+      "source_file": "src/components/UserTransformation.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "comp_memoryconstants",
+      "label": "MemoryConstants Component",
+      "file_type": "code",
+      "source_file": "src/components/MemoryConstants.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "comp_phasearoma",
+      "label": "PhaseAroma Component",
+      "file_type": "code",
+      "source_file": "src/components/PhaseAroma.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "comp_compositions",
+      "label": "Compositions Component",
+      "file_type": "code",
+      "source_file": "src/components/Compositions.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "comp_orchestrate",
+      "label": "Orchestrate Component",
+      "file_type": "code",
+      "source_file": "src/components/Orchestrate.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "comp_cinematicexp",
+      "label": "CinematicExp Component",
+      "file_type": "code",
+      "source_file": "src/components/CinematicExp.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "comp_powerline",
+      "label": "PowerLine Component",
+      "file_type": "code",
+      "source_file": "src/components/PowerLine.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "comp_calltoentry",
+      "label": "CallToEntry Component",
+      "file_type": "code",
+      "source_file": "src/components/CallToEntry.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "comp_footer",
+      "label": "Footer Component",
+      "file_type": "code",
+      "source_file": "src/components/Footer.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "reveal_css_class",
+      "label": ".reveal CSS Scroll-Reveal Pattern",
+      "file_type": "code",
+      "source_file": "src/components/RevealInit.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_narrative_system",
+      "label": "Brand Narrative \u2014 A System Not a Brand",
+      "file_type": "code",
+      "source_file": "src/app/layout.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_3versions",
+      "label": "3 Versions of Love \u2014 Core Concept",
+      "file_type": "document",
+      "source_file": "src/components/SystemIntro.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_memoryconstants_concept",
+      "label": "Memory Constants \u2014 Sensory Anchor Concept",
+      "file_type": "document",
+      "source_file": "src/components/MemoryConstants.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_phase_aroma",
+      "label": "Phase 1 \u2014 Aroma",
+      "file_type": "document",
+      "source_file": "src/components/PhaseAroma.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_fragrance_orchestration",
+      "label": "Fragrance Orchestration Philosophy",
+      "file_type": "document",
+      "source_file": "src/components/Orchestrate.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "brand_user_transformation_phases",
+      "label": "User Transformation \u2014 3 Phases",
+      "file_type": "document",
+      "source_file": "src/components/UserTransformation.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "product_void",
+      "label": "Product \u2014 VOID Fragrance",
+      "file_type": "code",
+      "source_file": "src/components/Compositions.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "product_signal",
+      "label": "Product \u2014 SIGNAL Fragrance",
+      "file_type": "code",
+      "source_file": "src/components/Compositions.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "product_echo",
+      "label": "Product \u2014 ECHO Fragrance",
+      "file_type": "code",
+      "source_file": "src/components/Compositions.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "fragrance_notes_top",
+      "label": "Top Notes \u2014 Opening Tier",
+      "file_type": "document",
+      "source_file": "src/components/Orchestrate.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "fragrance_notes_heart",
+      "label": "Heart Notes \u2014 Character Tier",
+      "file_type": "document",
+      "source_file": "src/components/Orchestrate.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "fragrance_notes_base",
+      "label": "Base Notes \u2014 Permanence Tier",
+      "file_type": "document",
+      "source_file": "src/components/Orchestrate.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "scroll_section_sequence",
+      "label": "Narrative Scroll Section Sequence",
+      "file_type": "code",
+      "source_file": "src/app/page.tsx",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "claudemd_rules",
+      "label": "CLAUDE.md \u2014 Development Rules",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "claudemd_swarm",
+      "label": "CLAUDE.md \u2014 Swarm Configuration",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "claudemd_agent_comms",
+      "label": "CLAUDE.md \u2014 Agent Communication Patterns",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "claudemd_memory",
+      "label": "CLAUDE.md \u2014 Memory and Learning System",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "purple_color_primary",
+      "label": "Purple Primary #7B2FBE",
+      "file_type": "code",
+      "source_file": "tailwind.config.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "purple_color_mid",
+      "label": "Purple Mid #9D4EDD",
+      "file_type": "code",
+      "source_file": "tailwind.config.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "purple_color_light",
+      "label": "Purple Light #C77DFF",
+      "file_type": "code",
+      "source_file": "tailwind.config.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "purple_color_pale",
+      "label": "Purple Pale #E0AAFF",
+      "file_type": "code",
+      "source_file": "tailwind.config.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "purple_color_deep",
+      "label": "Purple Deep #1A0533",
+      "file_type": "code",
+      "source_file": "tailwind.config.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "logo_brandmark",
+      "label": "3Love Brand Logo",
+      "file_type": "image",
+      "source_file": "public/logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "logo_colorPurple",
+      "label": "Purple Brand Color",
+      "file_type": "image",
+      "source_file": "public/logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "logo_colorBlack",
+      "label": "Black Background Color",
+      "file_type": "image",
+      "source_file": "public/logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "logo_grainyTexture",
+      "label": "Grainy Noise Texture Overlay",
+      "file_type": "image",
+      "source_file": "public/logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "logo_numeral3",
+      "label": "Stylised Number 3 Letterform",
+      "file_type": "image",
+      "source_file": "public/logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "logo_arrowChevron",
+      "label": "Arrow / Chevron Letterform",
+      "file_type": "image",
+      "source_file": "public/logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "logo_sparkStar",
+      "label": "Four-Point Star Spark",
+      "file_type": "image",
+      "source_file": "public/logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "grain_svgAsset",
+      "label": "Grain Noise SVG Asset",
+      "file_type": "image",
+      "source_file": "public/grain.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "grain_feTurbulence",
+      "label": "feTurbulence Fractal Noise Filter",
+      "file_type": "image",
+      "source_file": "public/grain.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "grain_rect",
+      "label": "Full-Bleed Noise Rectangle",
+      "file_type": "image",
+      "source_file": "public/grain.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "grain_visualPurpose",
+      "label": "Film Grain / Texture Overlay Effect",
+      "file_type": "image",
+      "source_file": "public/grain.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "page_home",
+      "target": "comp_nav",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/page.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "page_home",
+      "target": "comp_hero",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/page.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "page_home",
+      "target": "comp_revealinit",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/page.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "page_home",
+      "target": "comp_systemintro",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/page.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "page_home",
+      "target": "comp_usertransformation",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/page.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "page_home",
+      "target": "comp_memoryconstants",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/page.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "page_home",
+      "target": "comp_phasearoma",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/page.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "page_home",
+      "target": "comp_compositions",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/page.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "page_home",
+      "target": "comp_orchestrate",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/page.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "page_home",
+      "target": "comp_cinematicexp",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/page.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "page_home",
+      "target": "comp_powerline",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/page.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "page_home",
+      "target": "comp_calltoentry",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/page.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "page_home",
+      "target": "comp_footer",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/page.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "layout_root",
+      "target": "layout_fontsyne_load",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/layout.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "layout_root",
+      "target": "layout_fontinter_load",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/layout.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "layout_fontsyne_load",
+      "target": "tailwind_font_syne",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/layout.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "layout_fontinter_load",
+      "target": "tailwind_font_inter",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/layout.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "layout_root",
+      "target": "layout_metadata",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/layout.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "layout_metadata",
+      "target": "brand_narrative_system",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/layout.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_revealinit",
+      "target": "reveal_css_class",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/RevealInit.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_systemintro",
+      "target": "reveal_css_class",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/SystemIntro.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_usertransformation",
+      "target": "reveal_css_class",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/UserTransformation.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_memoryconstants",
+      "target": "reveal_css_class",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/MemoryConstants.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_phasearoma",
+      "target": "reveal_css_class",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/PhaseAroma.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_compositions",
+      "target": "reveal_css_class",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Compositions.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_orchestrate",
+      "target": "reveal_css_class",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Orchestrate.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_cinematicexp",
+      "target": "reveal_css_class",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/CinematicExp.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_powerline",
+      "target": "reveal_css_class",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/PowerLine.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_calltoentry",
+      "target": "reveal_css_class",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/CallToEntry.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_hero",
+      "target": "tailwind_anim_float",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Hero.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_hero",
+      "target": "tailwind_anim_glowpulse",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Hero.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_hero",
+      "target": "tailwind_anim_scrollline",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Hero.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_hero",
+      "target": "purple_color_primary",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Hero.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_hero",
+      "target": "tailwind_font_syne",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Hero.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_hero",
+      "target": "tailwind_font_inter",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Hero.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_nav",
+      "target": "tailwind_font_syne",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Nav.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_nav",
+      "target": "purple_color_light",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Nav.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_nav",
+      "target": "purple_color_primary",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Nav.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_compositions",
+      "target": "product_void",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Compositions.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_compositions",
+      "target": "product_signal",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Compositions.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_compositions",
+      "target": "product_echo",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Compositions.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_orchestrate",
+      "target": "fragrance_notes_top",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Orchestrate.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_orchestrate",
+      "target": "fragrance_notes_heart",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Orchestrate.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_orchestrate",
+      "target": "fragrance_notes_base",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Orchestrate.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_systemintro",
+      "target": "brand_3versions",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/SystemIntro.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_memoryconstants",
+      "target": "brand_memoryconstants_concept",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/MemoryConstants.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_phasearoma",
+      "target": "brand_phase_aroma",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/PhaseAroma.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_orchestrate",
+      "target": "brand_fragrance_orchestration",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Orchestrate.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_usertransformation",
+      "target": "brand_user_transformation_phases",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/UserTransformation.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "tailwind_purple_palette",
+      "target": "purple_color_primary",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tailwind.config.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "tailwind_purple_palette",
+      "target": "purple_color_mid",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tailwind.config.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "tailwind_purple_palette",
+      "target": "purple_color_light",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tailwind.config.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "tailwind_purple_palette",
+      "target": "purple_color_pale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tailwind.config.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "tailwind_purple_palette",
+      "target": "purple_color_deep",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tailwind.config.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_memoryconstants",
+      "target": "purple_color_mid",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/MemoryConstants.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_phasearoma",
+      "target": "purple_color_mid",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/PhaseAroma.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_orchestrate",
+      "target": "purple_color_mid",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Orchestrate.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_cinematicexp",
+      "target": "purple_color_mid",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/CinematicExp.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_powerline",
+      "target": "purple_color_light",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/PowerLine.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_calltoentry",
+      "target": "purple_color_light",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/CallToEntry.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_footer",
+      "target": "purple_color_primary",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Footer.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "page_home",
+      "target": "scroll_section_sequence",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "src/app/page.tsx",
+      "source_location": null,
+      "weight": 0.9
+    },
+    {
+      "source": "comp_revealinit",
+      "target": "scroll_section_sequence",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "src/components/RevealInit.tsx",
+      "source_location": null,
+      "weight": 0.9
+    },
+    {
+      "source": "brand_memoryconstants_concept",
+      "target": "brand_3versions",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "src/components/MemoryConstants.tsx",
+      "source_location": null,
+      "weight": 0.85
+    },
+    {
+      "source": "brand_phase_aroma",
+      "target": "brand_memoryconstants_concept",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "src/components/PhaseAroma.tsx",
+      "source_location": null,
+      "weight": 0.85
+    },
+    {
+      "source": "brand_fragrance_orchestration",
+      "target": "brand_memoryconstants_concept",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "src/components/Orchestrate.tsx",
+      "source_location": null,
+      "weight": 0.85
+    },
+    {
+      "source": "brand_user_transformation_phases",
+      "target": "brand_3versions",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "src/components/UserTransformation.tsx",
+      "source_location": null,
+      "weight": 0.9
+    },
+    {
+      "source": "product_void",
+      "target": "brand_memoryconstants_concept",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/components/Compositions.tsx",
+      "source_location": null,
+      "weight": 0.8
+    },
+    {
+      "source": "product_echo",
+      "target": "brand_memoryconstants_concept",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "src/components/Compositions.tsx",
+      "source_location": null,
+      "weight": 0.85
+    },
+    {
+      "source": "product_signal",
+      "target": "brand_memoryconstants_concept",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "src/components/Compositions.tsx",
+      "source_location": null,
+      "weight": 0.75
+    },
+    {
+      "source": "comp_cinematicexp",
+      "target": "brand_memoryconstants_concept",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "src/components/CinematicExp.tsx",
+      "source_location": null,
+      "weight": 0.85
+    },
+    {
+      "source": "comp_powerline",
+      "target": "brand_memoryconstants_concept",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/components/PowerLine.tsx",
+      "source_location": null,
+      "weight": 0.8
+    },
+    {
+      "source": "comp_calltoentry",
+      "target": "brand_narrative_system",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "src/components/CallToEntry.tsx",
+      "source_location": null,
+      "weight": 0.85
+    },
+    {
+      "source": "comp_footer",
+      "target": "brand_narrative_system",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Footer.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_systemintro",
+      "target": "brand_narrative_system",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/SystemIntro.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "fragrance_notes_base",
+      "target": "brand_memoryconstants_concept",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "src/components/Orchestrate.tsx",
+      "source_location": null,
+      "weight": 0.85
+    },
+    {
+      "source": "claudemd_rules",
+      "target": "claudemd_swarm",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "claudemd_swarm",
+      "target": "claudemd_agent_comms",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "claudemd_swarm",
+      "target": "claudemd_memory",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_usertransformation",
+      "target": "tailwind_font_syne",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/UserTransformation.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_usertransformation",
+      "target": "tailwind_font_inter",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/UserTransformation.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_compositions",
+      "target": "tailwind_font_syne",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Compositions.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_compositions",
+      "target": "tailwind_font_inter",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/Compositions.tsx",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "comp_hero",
+      "target": "purple_color_deep",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/components/Hero.tsx",
+      "source_location": null,
+      "weight": 0.8
+    },
+    {
+      "source": "comp_memoryconstants",
+      "target": "purple_color_deep",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/components/MemoryConstants.tsx",
+      "source_location": null,
+      "weight": 0.8
+    },
+    {
+      "source": "product_void",
+      "target": "fragrance_notes_base",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "src/components/Compositions.tsx",
+      "source_location": null,
+      "weight": 0.75
+    },
+    {
+      "source": "product_echo",
+      "target": "fragrance_notes_heart",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "src/components/Compositions.tsx",
+      "source_location": null,
+      "weight": 0.75
+    },
+    {
+      "source": "comp_footer",
+      "target": "comp_nav",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/components/Footer.tsx",
+      "source_location": null,
+      "weight": 0.8
+    },
+    {
+      "source": "logo_brandmark",
+      "target": "logo_colorPurple",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "public/logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "logo_brandmark",
+      "target": "logo_colorBlack",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "public/logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "logo_brandmark",
+      "target": "logo_numeral3",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "public/logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "logo_brandmark",
+      "target": "logo_arrowChevron",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "public/logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "logo_brandmark",
+      "target": "logo_sparkStar",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "public/logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "logo_brandmark",
+      "target": "logo_grainyTexture",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "public/logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "logo_grainyTexture",
+      "target": "grain_visualPurpose",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "public/logo.jpg",
+      "source_location": null,
+      "weight": 0.9
+    },
+    {
+      "source": "grain_svgAsset",
+      "target": "grain_feTurbulence",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "public/grain.svg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "grain_svgAsset",
+      "target": "grain_rect",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "public/grain.svg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "grain_rect",
+      "target": "grain_feTurbulence",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "public/grain.svg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "grain_svgAsset",
+      "target": "grain_visualPurpose",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "public/grain.svg",
+      "source_location": null,
+      "weight": 0.85
+    },
+    {
+      "source": "grain_svgAsset",
+      "target": "logo_grainyTexture",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "public/grain.svg",
+      "source_location": null,
+      "weight": 0.85
+    },
+    {
+      "source": "logo_numeral3",
+      "target": "logo_arrowChevron",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "public/logo.jpg",
+      "source_location": null,
+      "weight": 0.8
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "scroll_reveal_system",
+      "label": "Scroll Reveal Animation System",
+      "nodes": [
+        "comp_revealinit",
+        "reveal_css_class",
+        "scroll_section_sequence"
+      ],
+      "relation": "implement",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.95,
+      "source_file": "src/components/RevealInit.tsx"
+    },
+    {
+      "id": "purple_brand_design_system",
+      "label": "Purple Brand Design System",
+      "nodes": [
+        "tailwind_purple_palette",
+        "tailwind_font_syne",
+        "tailwind_anim_float"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.9,
+      "source_file": "tailwind.config.ts"
+    },
+    {
+      "id": "brand_memory_narrative",
+      "label": "Brand Memory Narrative Core",
+      "nodes": [
+        "brand_memoryconstants_concept",
+        "brand_3versions",
+        "brand_narrative_system"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "src/app/layout.tsx"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}
